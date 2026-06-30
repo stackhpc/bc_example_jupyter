@@ -21,6 +21,12 @@ module load <%= context.modules %>
 module list
 <%- end -%>
 
+<%- unless context.extra_modules_script.blank? -%>
+if [[ -f <%= context.extra_modules_script %> ]]; then
+  source <%= context.extra_modules_script %>
+fi
+<%- end -%>
+
 # Benchmark info
 echo "TIMING - Starting jupyter at: $(date)"
 
