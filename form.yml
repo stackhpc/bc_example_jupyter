@@ -30,9 +30,9 @@ attributes:
   extra_modules_script:
     label: Extra modules script
     help: If you'd like to load additional modules alongside jupyterhub, put the 'module load ...' commands into a text file (one 'module load...' per line) and specify its path here
-    widget: text_field
+    widget: path_selector
     required: false
-
+    display: true
 
   # Any extra command line arguments to feed to the `jupyter notebook ...`
   # command that launches the Jupyter notebook within the batch job
